@@ -1,0 +1,5 @@
+hari ini saya masuk kuliah devops
+kami belajar tentang github
+disini kami mcoba membuat file
+pertama kami membuat name repository
+dan create new file disini membuat sebuah text lima baris
